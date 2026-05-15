@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>社区论坛</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div id="app">
+        <header class="header">
+            <div class="container">
+                <h1 class="logo" onclick="router.navigate('/')">🏠 社区论坛</h1>
+                <div class="search-box">
+                    <input type="text" id="search-input" placeholder="搜索帖子...">
+                    <button onclick="handleSearch()">搜索</button>
+                </div>
+                <nav class="nav" id="nav"></nav>
+            </div>
+        </header>
+        
+        <main class="main container" id="main"></main>
+        
+        <div id="modal" class="modal" style="display: none;">
+            <div class="modal-content">
+                <span class="close" onclick="closeModal()">&times;</span>
+                <div id="modal-body"></div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="/static/js/api.js"></script>
+    <script src="/static/js/markdown.js"></script>
+    <script src="/static/js/app.js"></script>
+</body>
+</html>
